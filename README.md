@@ -44,9 +44,9 @@ Remove the discarded sequence IDs from taxonomy file [(Optional, as there were n
 ```
 Outputs:
 
-- Classifier: **ncbi_refseqs_classifier_04032026.qza**
-- Evaluation: ncbi_refseqs_classifier_evaluation.qzv
-- Taxonomy: ncbi_refseqs_predicted_taxonomy.qza
+- Classifier: [**ncbi_refseqs_classifier_04032026.qza**](https://mega.nz/file/0PIVTbgb#5QSyVU4Z7qamdP-XK7FtSg1qhApAm1jukpGi5JVoaxc)
+- Evaluation: *ncbi_refseqs_classifier_evaluation.qzv*
+- Taxonomy: *ncbi_refseqs_predicted_taxonomy.qza*
 
 `F-Measure` is **1** till Genus level, and **~0.95** at Species level.
 
