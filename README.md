@@ -50,4 +50,5 @@ Outputs:
 
 `F-Measure` is **1** till Genus level, and **~0.95** at Species level.
 
-> All downloads are in [data](./data) directory.
+> All downloads are in [data](./data) directory.  
+> Alternative download link: [MEGA](https://mega.nz/folder/taYHkAIK#VaXHt52OTI7abwKy5aAH8w)
